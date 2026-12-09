@@ -1,0 +1,49 @@
+.registration-page {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  min-height: 760px;
+  background: #f7f5ef;
+}
+.registration-photo {
+  display: flex;
+  align-items: flex-end;
+  min-height: 760px;
+  padding: clamp(32px, 6vw, 82px);
+  color: #fff;
+  background: linear-gradient(0deg, rgba(15, 43, 35, .9), rgba(15, 43, 35, .05) 85%), url("https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=1200&q=85") center/cover no-repeat;
+}
+.registration-photo-content { max-width: 470px; }
+.registration-photo-content h1 {
+  margin: 0 0 18px;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(34px, 4vw, 56px);
+  line-height: 1.12;
+  font-weight: 800;
+}
+.registration-photo-content p { max-width: 420px; margin: 0; color: rgba(255,255,255,.88); font-size: 16px; }
+.registration-form-wrap { display: flex; align-items: center; justify-content: center; padding: 48px 28px; }
+.registration-form-card { width: 100%; max-width: 520px; padding: clamp(26px, 4vw, 46px); background: #fff; box-shadow: 0 18px 55px rgba(28, 55, 43, .08); }
+.registration-form-card h2 { margin: 0; color: #173f34; font-family: "Manrope", sans-serif; font-size: clamp(28px, 3vw, 36px); font-weight: 800; line-height: 1.2; }
+.registration-intro { margin: 10px 0 28px; color: #69766f; }
+.registration-field { margin-bottom: 17px; }
+.registration-field label { display: block; margin-bottom: 7px; color: #263b34; font-size: 13px; font-weight: 700; }
+.registration-field input, .registration-field textarea { display: block; width: 100%; border: 1px solid #dce4dd; border-radius: 3px; padding: 12px 14px; background: #fff; color: #263b34; outline: none; transition: border-color .2s, box-shadow .2s; }
+.registration-field input:focus, .registration-field textarea:focus { border-color: #315e4f; box-shadow: 0 0 0 3px rgba(49, 94, 79, .1); }
+.registration-field textarea { resize: vertical; }
+.registration-field small { display: block; margin-top: 5px; color: #78857e; font-size: 11px; }
+.registration-submit { display: flex; align-items: center; justify-content: space-between; width: 100%; margin-top: 8px; padding: 14px 18px; border: 0; border-radius: 3px; background: #173f34; color: #fff; font-weight: 700; cursor: pointer; transition: background .2s; }
+.registration-submit:hover { background: #315e4f; }
+.registration-message { margin: 0 0 14px; padding: 10px 12px; border-left: 3px solid #315e4f; background: #e8f0e9; color: #173f34; font-size: 13px; }
+.registration-message.error { border-color: #b42318; background: #fff1f0; color: #b42318; }
+.registration-login { margin: 22px 0 0; color: #69766f; text-align: center; font-size: 13px; }
+.registration-login a { color: #173f34; font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 900px) {
+  .registration-page { grid-template-columns: 1fr; }
+  .registration-photo { min-height: 320px; padding: 38px 28px; }
+  .registration-photo-content h1 { max-width: 600px; }
+  .registration-form-wrap { padding: 32px 18px; }
+}
+@media (max-width: 480px) {
+  .registration-photo { min-height: 280px; }
+  .registration-form-card { padding: 24px 18px; }
+}
